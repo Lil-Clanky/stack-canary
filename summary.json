@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261130T033004.463379Z",
+  "timestamp": "20261201T033002.697066Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -14,16 +14,16 @@
   "regressions": [],
   "infra_errors": [
     {
-      "message": "start Ollama 0.40.16 master refused: macOS memory pressure level 2"
+      "message": "memory watchdog stopped Ollama 0.40.16: swap use 4.2 GiB exceeds max_swap_gb = 4"
     }
   ],
   "isolation_errors": [],
   "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 256999952384,
-  "peak_swap_used_bytes": 4351653315,
-  "duration_s": 8.01626787497662,
+  "lowest_free_bytes": 256986914816,
+  "peak_swap_used_bytes": 4514119680,
+  "duration_s": 53.665542792063206,
   "exit_code": 2,
   "status": "error"
 }
