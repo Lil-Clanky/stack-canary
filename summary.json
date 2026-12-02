@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261201T033002.697066Z",
+  "timestamp": "20261202T033003.856272Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -14,16 +14,16 @@
   "regressions": [],
   "infra_errors": [
     {
-      "message": "memory watchdog stopped Ollama 0.40.16: swap use 4.2 GiB exceeds max_swap_gb = 4"
+      "message": "start Ollama 0.40.16 master refused: swap use 4.6 GiB exceeds max_swap_gb = 4"
     }
   ],
   "isolation_errors": [],
   "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 256986914816,
-  "peak_swap_used_bytes": 4514119680,
-  "duration_s": 53.665542792063206,
+  "lowest_free_bytes": 256986333184,
+  "peak_swap_used_bytes": 4923787837,
+  "duration_s": 9.586190040921792,
   "exit_code": 2,
   "status": "error"
 }
