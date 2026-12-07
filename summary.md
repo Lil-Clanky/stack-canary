@@ -4,9 +4,9 @@
 - Ran: none
 - Unverified Hermes: none
 - Failed Hermes verification: none
-- Lowest free disk (bytes): 256495742976
-- Peak swap (bytes): 5058655683
-- Duration (seconds): 16.61
+- Lowest free disk (bytes): 256495726592
+- Peak swap (bytes): 5031591936
+- Duration (seconds): 18.32
 
 ## Regressions
 
@@ -14,7 +14,7 @@
 
 ## Infrastructure errors
 
-- Watch: start Ollama 0.40.16 master refused: swap use 4.7 GiB exceeds max_swap_gb = 4
+- Watch: start Ollama 0.40.16 master refused: macOS memory pressure level 2
 
 ## Isolation errors
 
