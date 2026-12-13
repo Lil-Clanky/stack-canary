@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261212T033002.595659Z",
+  "timestamp": "20261213T033005.038871Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -21,9 +21,9 @@
   "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 254878310400,
-  "peak_swap_used_bytes": 9123785605,
-  "duration_s": 115.03426037472673,
+  "lowest_free_bytes": 254338637824,
+  "peak_swap_used_bytes": 9796384195,
+  "duration_s": 232.95737445913255,
   "exit_code": 2,
   "status": "error"
 }
