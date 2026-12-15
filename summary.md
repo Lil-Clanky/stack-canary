@@ -4,9 +4,9 @@
 - Ran: none
 - Unverified Hermes: none
 - Failed Hermes verification: none
-- Lowest free disk (bytes): 254344613888
-- Peak swap (bytes): 7620127621
-- Duration (seconds): 29.49
+- Lowest free disk (bytes): 253788463104
+- Peak swap (bytes): 9166001275
+- Duration (seconds): 147.69
 
 ## Regressions
 
