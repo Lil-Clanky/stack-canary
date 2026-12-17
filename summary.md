@@ -1,12 +1,12 @@
 # Stack Canary watch — error
 
-- Selected: 0.40.22, 0.40.21
+- Selected: 0.40.23, 0.40.22
 - Ran: none
 - Unverified Hermes: none
 - Failed Hermes verification: none
-- Lowest free disk (bytes): 253803003904
-- Peak swap (bytes): 11439314043
-- Duration (seconds): 61.28
+- Lowest free disk (bytes): 253243387904
+- Peak swap (bytes): 10472453571
+- Duration (seconds): 262.88
 
 ## Regressions
 
