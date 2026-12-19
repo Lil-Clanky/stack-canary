@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261218T033005.967571Z",
+  "timestamp": "20261219T033003.457114Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -7,8 +7,8 @@
   ],
   "hermes_tag": "v0.23.2",
   "selected": [
-    "0.40.23",
-    "0.40.22"
+    "0.40.24",
+    "0.40.23"
   ],
   "ran": [],
   "regressions": [],
@@ -21,9 +21,9 @@
   "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 253250854912,
-  "peak_swap_used_bytes": 10758976963,
-  "duration_s": 30.475771458353847,
+  "lowest_free_bytes": 252689960960,
+  "peak_swap_used_bytes": 12098532803,
+  "duration_s": 440.8757403749041,
   "exit_code": 2,
   "status": "error"
 }
