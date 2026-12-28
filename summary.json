@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261222T033006.182693Z",
+  "timestamp": "20261228T033006.210674Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -7,23 +7,23 @@
   ],
   "hermes_tag": "v0.23.2",
   "selected": [
-    "0.40.25",
-    "0.40.24"
+    "0.40.26",
+    "0.40.25"
   ],
   "ran": [],
   "regressions": [],
   "infra_errors": [
     {
-      "message": "start Ollama 0.40.16 master refused: macOS memory pressure level 2"
+      "message": "memory watchdog stopped Ollama 0.40.16: macOS memory pressure level 4"
     }
   ],
   "isolation_errors": [],
   "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 251927441408,
-  "peak_swap_used_bytes": 15512570429,
-  "duration_s": 29.431662166956812,
+  "lowest_free_bytes": 250178998272,
+  "peak_swap_used_bytes": 3673623101,
+  "duration_s": 130.1996722909971,
   "exit_code": 2,
   "status": "error"
 }

@@ -1,12 +1,12 @@
 # Stack Canary watch — error
 
-- Selected: 0.40.25, 0.40.24
+- Selected: 0.40.26, 0.40.25
 - Ran: none
 - Unverified Hermes: none
 - Failed Hermes verification: none
-- Lowest free disk (bytes): 251927441408
-- Peak swap (bytes): 15512570429
-- Duration (seconds): 29.43
+- Lowest free disk (bytes): 250178998272
+- Peak swap (bytes): 3673623101
+- Duration (seconds): 130.20
 
 ## Regressions
 
@@ -14,7 +14,7 @@
 
 ## Infrastructure errors
 
-- Watch: start Ollama 0.40.16 master refused: macOS memory pressure level 2
+- Watch: memory watchdog stopped Ollama 0.40.16: macOS memory pressure level 4
 
 ## Isolation errors
 
