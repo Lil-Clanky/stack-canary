@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261228T033006.210674Z",
+  "timestamp": "20261229T033001.678258Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -10,20 +10,100 @@
     "0.40.26",
     "0.40.25"
   ],
-  "ran": [],
+  "ran": [
+    "0.40.26",
+    "0.40.25"
+  ],
   "regressions": [],
   "infra_errors": [
     {
-      "message": "memory watchdog stopped Ollama 0.40.16: macOS memory pressure level 4"
+      "version": "0.40.26",
+      "model": "llama3.2:3b",
+      "code": "api_error",
+      "message": "/v1/chat/completions: timeout_stall",
+      "http_status": null,
+      "body_excerpt": ""
+    },
+    {
+      "version": "0.40.26",
+      "model": "granite4:3b-h",
+      "check": "B6",
+      "message": "harness_requires_launchd"
+    },
+    {
+      "version": "0.40.26",
+      "model": "qwen3.5:0.8b",
+      "check": "B6",
+      "message": "harness_requires_launchd"
+    },
+    {
+      "version": "0.40.25",
+      "model": "llama3.2:3b",
+      "code": "memory_pressure",
+      "message": "A1 on llama3.2:3b refused: macOS memory pressure level 2",
+      "http_status": null,
+      "body_excerpt": null
+    },
+    {
+      "version": "0.40.25",
+      "model": "granite4:3b-h",
+      "code": "memory_pressure",
+      "message": "load canary-granite4-3b-h refused: macOS memory pressure level 2",
+      "http_status": null,
+      "body_excerpt": null
+    },
+    {
+      "version": "0.40.25",
+      "model": "qwen3.5:0.8b",
+      "code": "memory_pressure",
+      "message": "load canary-qwen3.5-0.8b refused: macOS memory pressure level 2",
+      "http_status": null,
+      "body_excerpt": null
     }
   ],
   "isolation_errors": [],
-  "unverified_hermes": [],
-  "new_unverified_hermes": [],
-  "failed_hermes": [],
-  "lowest_free_bytes": 250178998272,
-  "peak_swap_used_bytes": 3673623101,
-  "duration_s": 130.1996722909971,
+  "unverified_hermes": [
+    "v1.1.2",
+    "v1.1.1",
+    "v1.1.0",
+    "v1.0.8",
+    "v1.0.7",
+    "v1.0.6",
+    "v1.0.5",
+    "v1.0.4",
+    "v1.0.3",
+    "v1.0.2",
+    "v1.0.1",
+    "v1.0.0",
+    "v0.23.6",
+    "v0.23.5",
+    "v0.23.4",
+    "v0.23.3"
+  ],
+  "new_unverified_hermes": [
+    "v1.1.2",
+    "v1.1.1",
+    "v1.1.0",
+    "v1.0.8",
+    "v1.0.7",
+    "v1.0.6",
+    "v1.0.5",
+    "v1.0.4",
+    "v1.0.3",
+    "v1.0.2",
+    "v1.0.1",
+    "v1.0.0",
+    "v0.23.6",
+    "v0.23.5",
+    "v0.23.4",
+    "v0.23.3"
+  ],
+  "failed_hermes": [
+    "v1.1.2"
+  ],
+  "lowest_free_bytes": 247357804544,
+  "peak_swap_used_bytes": 3291217920,
+  "duration_s": 377.37585841701366,
   "exit_code": 2,
   "status": "error"
 }
