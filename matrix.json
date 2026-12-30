@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T03:31:41.789993+00:00",
+  "generated": "2026-12-30T03:30:06.986572+00:00",
   "cells": [
     {
       "ollama": "0.40.15",
@@ -294,145 +294,145 @@
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A1",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A2",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A3",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A4",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A5",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "granite4:3b-h",
       "check": "A6",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A1",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A2",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A3",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A4",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A5",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "llama3.2:3b",
       "check": "A6",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A1",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A2",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A3",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A4",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A5",
-      "status": "error",
-      "passed": 0,
-      "attempts": 0
+      "status": "pass",
+      "passed": 3,
+      "attempts": 3
     },
     {
       "ollama": "0.40.25",
       "model": "qwen3.5:0.8b",
       "check": "A6",
-      "status": "error",
+      "status": "fail",
       "passed": 0,
-      "attempts": 0
+      "attempts": 3
     },
     {
       "ollama": "0.40.26",
