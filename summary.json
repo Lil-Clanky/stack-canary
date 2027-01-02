@@ -1,5 +1,5 @@
 {
-  "timestamp": "20261230T033003.008916Z",
+  "timestamp": "20270102T033004.341009Z",
   "models": [
     "llama3.2:3b",
     "granite4:3b-h",
@@ -10,79 +10,20 @@
     "0.40.26",
     "0.40.25"
   ],
-  "ran": [
-    "0.40.26",
-    "0.40.25"
-  ],
+  "ran": [],
   "regressions": [],
   "infra_errors": [
     {
-      "version": "0.40.26",
-      "model": "llama3.2:3b",
-      "code": "memory_pressure",
-      "message": "A1 on llama3.2:3b refused: macOS memory pressure level 2",
-      "http_status": null,
-      "body_excerpt": null
-    },
-    {
-      "version": "0.40.26",
-      "model": "granite4:3b-h",
-      "code": "memory_pressure",
-      "message": "load canary-granite4-3b-h refused: macOS memory pressure level 2",
-      "http_status": null,
-      "body_excerpt": null
-    },
-    {
-      "version": "0.40.26",
-      "model": "qwen3.5:0.8b",
-      "code": "memory_pressure",
-      "message": "load canary-qwen3.5-0.8b refused: macOS memory pressure level 2",
-      "http_status": null,
-      "body_excerpt": null
-    },
-    {
-      "version": "0.40.25",
-      "model": "llama3.2:3b",
-      "check": "B6",
-      "message": "harness_requires_launchd"
-    },
-    {
-      "version": "0.40.25",
-      "model": "granite4:3b-h",
-      "check": "B6",
-      "message": "harness_requires_launchd"
-    },
-    {
-      "version": "0.40.25",
-      "model": "qwen3.5:0.8b",
-      "check": "B6",
-      "message": "harness_requires_launchd"
+      "message": "start Ollama 0.40.26 master refused: swap use 4.7 GiB exceeds max_swap_gb = 4"
     }
   ],
   "isolation_errors": [],
-  "unverified_hermes": [
-    "v1.1.2",
-    "v1.1.1",
-    "v1.1.0",
-    "v1.0.8",
-    "v1.0.7",
-    "v1.0.6",
-    "v1.0.5",
-    "v1.0.4",
-    "v1.0.3",
-    "v1.0.2",
-    "v1.0.1",
-    "v1.0.0",
-    "v0.23.6",
-    "v0.23.5",
-    "v0.23.4",
-    "v0.23.3"
-  ],
+  "unverified_hermes": [],
   "new_unverified_hermes": [],
   "failed_hermes": [],
-  "lowest_free_bytes": 268196524032,
-  "peak_swap_used_bytes": 3733916221,
-  "duration_s": 82.3104111669818,
+  "lowest_free_bytes": 256488677376,
+  "peak_swap_used_bytes": 4994891776,
+  "duration_s": 139.46711795800366,
   "exit_code": 2,
   "status": "error"
 }

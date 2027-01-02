@@ -1,6 +1,6 @@
 # Stack Canary compatibility matrix
 
-- Date: 2026-12-30 (UTC)
+- Date: 2027-01-01 (UTC)
 - Hermes: v0.23.2
 - Isolation: pass
 
